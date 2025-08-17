@@ -8,11 +8,10 @@ public class Order {
     private List<OrderItem> orderItems;
     private double totalPrice;
 
-    public Order(int id, int customerId, List<OrderItem> orderItems, double totalPrice) {
+    public Order(int id, int customerId, List<OrderItem> orderItems) {
         this.id = id;
         this.customerId = customerId;
         this.orderItems = orderItems;
-        this.totalPrice = totalPrice;
     }
 
     public Order() {
