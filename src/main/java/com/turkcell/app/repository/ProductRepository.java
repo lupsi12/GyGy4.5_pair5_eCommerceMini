@@ -28,16 +28,4 @@
         public void delete(Product product) {
 
         }
-        public boolean stockControl(int id, int count)
-        {
-            Product product = products.stream()
-                    .filter(t -> t.getId() == id)
-                    .findFirst()
-                    .orElse(null);
-
-            if (product.getStock() < count)
-                return false;
-
-            return true;
-        }
     }
