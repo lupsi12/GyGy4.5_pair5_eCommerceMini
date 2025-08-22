@@ -3,6 +3,7 @@ package com.turkcell.app.service;
 import com.turkcell.app.entity.Order;
 import com.turkcell.app.entity.Product;
 import com.turkcell.app.repository.Irepository;
+import com.turkcell.app.repository.OrderRepository;
 
 public class OrderService {
     Irepository<Order> orderRepository;
@@ -24,8 +25,7 @@ public class OrderService {
     }
     public double totalPrice(int id)
     {
-        Order order = orderRepository.findById(id);
-        return order.getTotalPrice();
+        return ((OrderRepository)orderRepository).totalPrice(id);
     }
 
 
