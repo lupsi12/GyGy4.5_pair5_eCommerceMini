@@ -1,7 +1,5 @@
 package com.turkcell.app.entity;
 
-import java.util.List;
-
 public class OrderItem {
     private int id;
     private int productId;

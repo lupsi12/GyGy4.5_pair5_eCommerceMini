@@ -9,12 +9,20 @@ public class Order {
     private double totalPrice;
 
     public Order(int id, int customerId, List<OrderItem> orderItems) {
+        ///this.id = UUID.randomUUID().toString().hashCode();
         this.id = id;
         this.customerId = customerId;
         this.orderItems = orderItems;
-    }
 
+        double totalPrice = 0;
+        for (OrderItem item : orderItems) {
+            totalPrice += item.getPrice() * item.getQuantity();
+        }
+
+        this.totalPrice = totalPrice;
+    }
     public Order() {
+        //this.id = UUID.randomUUID().toString().hashCode();
     }
 
     public int getId() {

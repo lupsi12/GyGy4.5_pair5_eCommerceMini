@@ -1,6 +1,5 @@
 package com.turkcell.app.service;
 
-import com.turkcell.app.entity.Customer;
 import com.turkcell.app.entity.Product;
 import com.turkcell.app.repository.Irepository;
 
@@ -18,7 +17,6 @@ public class ProductService {
     public boolean stockControl(int id, int count)
     {
         Product product = productRepository.findById(id);
-
         if (product.getStock() < count)
             return false;
 
